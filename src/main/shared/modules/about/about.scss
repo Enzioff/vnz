@@ -1,0 +1,93 @@
+.about {
+  position: relative;
+
+  &__decor {
+    position: absolute;
+    left: -90%;
+    bottom: 0;
+
+    @include text(rgba($border, .3), 400px, 400);
+    line-height: 1;
+    white-space: nowrap;
+
+    z-index: -1;
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  &__cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+  }
+
+  &__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 55px;
+    height: 55px;
+
+    img {
+      @include contain();
+    }
+  }
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding: 28px;
+    background-color: $white;
+    box-shadow: 0 4px 4px 0 #00000040;
+    border-radius: 10px;
+
+    &--accent {
+      position: relative;
+      top: -25px;
+      background: linear-gradient(90deg, #192D48 0%, #3E7E91 100%);
+
+      .about__head {
+        color: $white;
+
+        &::after {
+          background-color: $white;
+        }
+      }
+
+      .about__text {
+        color: $white;
+      }
+    }
+  }
+
+  &__detail {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+  }
+
+  &__head {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    @include text($primary-accent, 18px, 500);
+
+    &::after {
+      content: "";
+      display: block;
+      width: 66px;
+      height: 2px;
+      background-color: $yellow;
+    }
+  }
+
+  &__text {
+    @include text($primary-accent, 17px, 400);
+  }
+}

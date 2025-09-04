@@ -1,0 +1,53 @@
+.grid {
+  display: grid;
+  grid-auto-flow: dense;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 24px;
+  width: 100%;
+
+  @include r($mobile) {
+    gap: 18px;
+  }
+
+  &--align-center {
+    align-items: center;
+  }
+
+  @include rmin($mobile + 1) {
+    @for $i from 1 through 12 {
+      .grid__item--#{$i} {
+        grid-column: span $i;
+      }
+    }
+  }
+
+  @include rmin($mobile + 1) {
+    @for $i from 1 through 12 {
+      .grid__item-row--#{$i} {
+        grid-row: span $i;
+      }
+    }
+  }
+
+  @include r($mobile) {
+    grid-template-columns: repeat(4, 1fr);
+
+    @for $i from 1 through 4 {
+      .grid__item-mob--#{$i} {
+        grid-column: span $i;
+      }
+    }
+  }
+
+  &__item {
+    &--bottom {
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+
+      @include r($mobile) {
+        justify-content: flex-start;
+      }
+    }
+  }
+}

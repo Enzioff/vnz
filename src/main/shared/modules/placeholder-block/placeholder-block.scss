@@ -1,0 +1,29 @@
+.placeholder-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+  padding: 66px;
+  background: url("../assets/images/placeholder-bg.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  border-radius: 5px;
+  overflow: hidden;
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  &__title {
+    @include text($white, 20px, 500);
+    text-align: center;
+  }
+
+  &__text {
+    @include text($white, 18px, 500);
+    text-align: center;
+  }
+}

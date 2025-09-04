@@ -1,0 +1,73 @@
+.goal {
+  position: relative;
+  margin-left: 23px;
+  background-color: $white;
+  border: 2px solid $border;
+  border-radius: 10px;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 53px;
+    left: -23px;
+    display: block;
+    width: calc(100% + 13px);
+    height: calc(100% - 45px);
+    border-radius: 10px;
+    background-color: $yellow;
+    z-index: -1;
+  }
+
+  &__content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: 39px 210px;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  &__decor {
+    position: absolute;
+    display: flex;
+    flex-shrink: 0;
+    object-fit: cover;
+    object-position: center;
+    z-index: 0;
+
+    &--1 {
+      bottom: -32px;
+      left: -28px;
+      width: 183px;
+      height: 183px;
+    }
+
+    &--2 {
+      top: 0;
+      right: -50px;
+      width: 424px;
+      height: 424px;
+    }
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    gap: 34px;
+    max-width: 910px;
+    z-index: 1;
+    background-color: $white;
+  }
+
+  &__title {
+    @include text($primary-accent, 36px, 500);
+
+    span {
+      color: $yellow;
+    }
+  }
+
+  &__text {
+    @include text($primary, 18px, 500, none, 32px);
+  }
+}

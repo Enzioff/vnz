@@ -1,0 +1,42 @@
+.title {
+  @include text($primary-accent, 20px, 500);
+
+  @include r($mobile) {
+    font-weight: 600;
+    font-size: 16px;
+  }
+
+  span {
+    color: $yellow;
+  }
+
+  &--main {
+    @include text($white, 36px, 600);
+
+    @include r($mobile) {
+      font-size: 18px;
+    }
+  }
+
+  &--dark {
+    color: $primary-accent;
+  }
+
+  &--preview {
+    @include text($primary-accent, 40px, 600);
+
+    @include r($mobile) {
+      font-size: 18px;
+    }
+  }
+
+  &--light {
+      color: $white;
+  }
+
+  &--accent {
+    span {
+      color: $yellow;
+    }
+  }
+}

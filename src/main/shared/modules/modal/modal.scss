@@ -1,0 +1,10 @@
+.modal {
+  display: flex;
+  width: 630px;
+  padding: 0 !important;
+
+  @include r($mobile) {
+    width: 100%;
+    max-width: 630px;
+  }
+}

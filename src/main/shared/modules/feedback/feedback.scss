@@ -1,0 +1,14 @@
+.feedback {
+  &__info {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__text {
+    @include text($primary, 18px, 500);
+
+    span {
+      color: $yellow;
+    }
+  }
+}

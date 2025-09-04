@@ -1,0 +1,47 @@
+.slider {
+
+  &--reviews {
+    .swiper {
+      padding: 32px 0;
+    }
+
+    .swiper-slide {
+      width: auto;
+    }
+  }
+
+  &--auto {
+    .swiper-slide {
+      width: auto !important;
+    }
+  }
+}
+
+.swiper-control {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+}
+
+.swiper-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: $yellow;
+  cursor: pointer;
+
+  svg {
+    display: flex;
+    color: $white;
+    width: 9px;
+    height: 16px;
+  }
+
+  &--prev {
+    transform: rotate(180deg);
+  }
+}

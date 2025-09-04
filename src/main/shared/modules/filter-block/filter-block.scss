@@ -1,0 +1,137 @@
+.filter-block {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+
+  @include r($mobile) {
+    gap: 15px;
+  }
+
+  &__header {
+    display: flex;
+    gap: 12px;
+
+    @include r($mobile) {
+      flex-direction: column;
+      gap: 15px;
+    }
+  }
+
+  &__search {
+    display: flex;
+    flex-grow: 1;
+    border: 2px solid $border;
+    border-radius: 10px;
+
+    input {
+      display: flex;
+      flex-grow: 1;
+      padding: 17px 20px;
+
+      @include text($primary-accent, 18px, 400);
+
+      @include r($mobile) {
+        padding: 15px 9px;
+        font-size: 12px;
+      }
+
+      &::placeholder {
+        color: rgba($primary-accent, .5);
+      }
+
+      &::-webkit-search-decoration,
+      &::-webkit-search-cancel-button,
+      &::-webkit-search-results-button,
+      &::-webkit-search-results-decoration {
+        display: none;
+      }
+    }
+  }
+
+  &__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 20px;
+    cursor: pointer;
+
+    svg {
+      display: flex;
+      width: 15px;
+      height: 15px;
+    }
+  }
+
+  &__select {
+    position: relative;
+    width: 361px;
+    border: 2px solid $border;
+    border-radius: 10px;
+    cursor: pointer;
+
+    @include r($mobile) {
+      width: 100%;
+    }
+
+    select {
+      display: flex;
+      width: 100%;
+      padding: 21px 40px 21px 16px;
+      @include text($primary-accent, 18px, 400);
+
+      @include r($mobile) {
+        padding: 15px 9px;
+        font-size: 12px;
+      }
+    }
+
+    .filter-block__icon {
+      position: absolute;
+      top: 50%;
+      right: 21px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+      cursor: pointer;
+
+      transform: translateY(-50%) rotate(90deg);
+
+      svg {
+        display: flex;
+        width: 17px;
+        height: 17px;
+        color: $primary-accent;
+      }
+    }
+  }
+
+  &__tags {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 11px;
+  }
+
+  &__tag {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 28px;
+    @include text($primary-accent, 18px, 400);
+    border: 2px solid $border;
+    border-radius: 100px;
+
+    @include r($mobile) {
+      flex-grow: 1;
+      font-size: 12px;
+    }
+
+    &.active {
+      padding: 10px 30px;
+      color: $white;
+      border: none;
+      background: linear-gradient(90deg, #192D48 0%, #3E7E91 100%);
+    }
+  }
+}

@@ -1,0 +1,23 @@
+.input {
+  display: flex;
+  flex-grow: 1;
+  padding: 19px 12px;
+
+  @include text($primary, 16px, 500);
+
+  border: 2px solid $primary;
+  border-radius: 5px;
+
+  @include r($mobile) {
+    padding: 10px 12px;
+    border-width: 1px;
+  }
+
+  &::placeholder {
+    color: rgba($primary, 0.3);
+  }
+
+  &--area {
+    min-height: 115px;
+  }
+}

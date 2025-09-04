@@ -1,0 +1,19 @@
+.news {
+  display: flex;
+  flex-direction: column;
+  gap: 70px;
+
+  &__pagination {
+    align-self: center;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+
+    @include r($mobile) {
+      gap: 16px;
+    }
+  }
+}

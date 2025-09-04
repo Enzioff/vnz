@@ -1,0 +1,41 @@
+.article-service {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  height: 100%;
+  min-height: 227px;
+  padding: 28px 35px;
+  background-color: $white;
+  border-radius: 10px;
+  box-shadow: 0 4px 4px 0 #00000040;
+  z-index: 1;
+
+  @include r($mobile) {
+    padding: 20px 14px;
+  }
+
+  &__title {
+    @include text($primary, 18px, 500);
+
+    @include r($mobile) {
+      font-size: 16px;
+    }
+  }
+
+  &__text {
+    @include text($primary, 16px, 400);
+
+    @include r($mobile) {
+      font-size: 14px;
+    }
+  }
+
+  &__footer {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: auto;
+  }
+}

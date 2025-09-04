@@ -1,0 +1,25 @@
+.text {
+  @include text($primary-accent, 16px, 400);
+
+  @include r($mobile) {
+    font-size: 14px;
+  }
+
+  &--medium {
+    font-size: 18px;
+    font-weight: 500;
+
+    @include r($mobile) {
+      font-size: 16px;
+    }
+  }
+
+  &--middle {
+    font-size: 20px;
+    font-weight: 500;
+  }
+
+  &--light {
+    color: $white;
+  }
+}

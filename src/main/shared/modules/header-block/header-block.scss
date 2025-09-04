@@ -1,0 +1,71 @@
+.header-block {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 45px;
+
+  @include r($mobile) {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 25px;
+  }
+
+  &--column {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 24px;
+
+    &-center {
+      align-items: center;
+    }
+  }
+
+  &--large {
+    margin-bottom: 110px;
+
+    @include r($mobile) {
+      margin-bottom: 30px;
+    }
+  }
+
+  &--center {
+    justify-content: center;
+  }
+
+  &--clean {
+    margin-bottom: 0;
+  }
+
+  &--accent {
+    position: relative;
+    padding: 25px 0;
+
+    &::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: calc(-100vw + 270px);
+      display: block;
+      width: 100vw;
+      height: 2px;
+      background-color: $yellow;
+
+      @include preventUserSelect();
+    }
+
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: calc(-100vw + 270px);
+      display: block;
+      width: 100vw;
+      height: 2px;
+      background-color: $yellow;
+
+      @include preventUserSelect();
+    }
+  }
+}

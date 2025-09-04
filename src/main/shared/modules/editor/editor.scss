@@ -1,0 +1,51 @@
+.editor {
+  li, p, span {
+    @include text($primary-accent, 20px, 500, none, 170%);
+
+    @include r($mobile) {
+      @include text($primary-accent, 16px, 500, none, 120%);
+    }
+
+    a {
+      font: inherit;
+
+      &:hover {
+        opacity: .7;
+      }
+    }
+  }
+
+  ul {
+    margin-bottom: 30px;
+    list-style: disc;
+    padding-left: 25px;
+  }
+
+  ol {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    list-style: decimal;
+    padding-left: 25px;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    margin-bottom: 10px;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 130%;
+    letter-spacing: -1%;
+
+    @include r($mobile) {
+      font-weight: 700;
+      font-size: 14px;
+      line-height: 100%;
+    }
+  }
+
+  &--light {
+    li, p, span {
+      color: $white;
+    }
+  }
+}

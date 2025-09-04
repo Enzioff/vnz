@@ -1,0 +1,32 @@
+.notation {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  padding: 39px 31px;
+  background: linear-gradient(90deg, #192D48 0%, #3E7E91 100%);
+  border-radius: 5px;
+  overflow: hidden;
+
+  &__header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  &__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 21px;
+    height: 21px;
+
+    img {
+      @include contain();
+    }
+  }
+
+  &__editor {
+    margin-left: 35px;
+  }
+}

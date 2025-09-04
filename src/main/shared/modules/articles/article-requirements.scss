@@ -1,0 +1,142 @@
+.article-requirements {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding: 27px 33px;
+  height: 100%;
+  background-color: $white;
+  box-shadow: 0 15px 22px 0 #0000001A, 0 6px 9px 0 #0000001A;
+  border-radius: 5px;
+
+  &--row {
+    .article-requirements__list {
+      flex-direction: row;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .article-requirements__item {
+      align-items: center;
+    }
+  }
+
+  &--flat {
+    box-shadow: none;
+    border: 1px solid rgba($primary-accent, .2);
+    border-radius: 12px;
+  }
+
+  &--dots {
+    .article-requirements__list {
+      gap: 15px;
+    }
+    .article-requirements__item {
+      padding: 0;
+      border: none;
+
+      &::before {
+        content: '';
+        display: flex;
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background-color: $primary-accent;
+      }
+    }
+  }
+
+  &--center {
+    justify-content: center;
+  }
+
+  &--accent {
+    .article-requirements__icon {
+      width: 32px;
+      height: 32px;
+      padding: 5px;
+      background: linear-gradient(90deg, #192D48 0%, #3E7E91 100%);
+      border-radius: 10px;
+    }
+  }
+
+  &__header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  &__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+
+    img {
+      @include contain();
+    }
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__title {
+    @include text($primary-accent, 20px, 500);
+  }
+
+  &__item {
+    display: flex;
+    gap: 16px;
+    padding-top: 24px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid rgba($primary, .3);
+
+    &:first-child {
+      padding-top: 0;
+    }
+
+    &:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    &--center {
+      align-items: center;
+    }
+  }
+
+  &__count {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 33px;
+    height: 33px;
+
+    @include text($white, 14px, 600);
+
+    border-radius: 50%;
+    background: linear-gradient(90deg, #192D48 0%, #3E7E91 100%);
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    span {
+      @include text($primary-accent, 18px, 500);
+
+      & ~ span {
+        font-size: 16px;
+        font-weight: 400;
+      }
+    }
+  }
+
+  &__text {
+    @include text($primary-accent, 18px, 500);
+  }
+}

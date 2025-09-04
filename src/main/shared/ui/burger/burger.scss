@@ -1,0 +1,43 @@
+.burger {
+  position: relative;
+  display: none;
+  flex-direction: column;
+  width: 22px;
+  height: 16px;
+
+  @include r($mobile) {
+    display: flex;
+  }
+
+  &__item {
+    position: absolute;
+    top: 7px;
+    left: 0;
+    display: flex;
+    width: 19px;
+    height: 2px;
+    background-color: $primary;
+    border-radius: 20px;
+  }
+
+  &::before,
+  &::after {
+    position: absolute;
+    top: 0;
+    left: 0;
+    content: "";
+    display: flex;
+    width: 22px;
+    height: 2px;
+    background-color: $primary;
+    border-radius: 20px;
+  }
+
+  &::before {
+    width: 14px;
+  }
+
+  &::after {
+    top: 14px;
+  }
+}

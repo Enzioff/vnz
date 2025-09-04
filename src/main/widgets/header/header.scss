@@ -1,0 +1,140 @@
+.header {
+  position: relative;
+  margin-bottom: 50px;
+
+  &__top {
+    padding: 15px 0;
+    border-bottom: 1px solid rgba($white, 0.15);
+    background: $gradient-primary;
+
+    @include r($mobile) {
+      padding: 14px 0;
+    }
+
+    .header__wrapper {
+      margin: 0 auto;
+      padding: 0;
+      max-width: 1064px;
+      background-color: transparent !important;
+      background: transparent !important;
+      border-radius: 0;
+    }
+  }
+
+  &__text,
+  &__link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    @include text($white, 16px, 600, none, 24px);
+
+    @include r($mobile) {
+      font-size: 14px;
+    }
+  }
+
+  &__link {
+    @include defaultHover();
+  }
+
+  &__wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 25px;
+    padding: 14px 20px;
+
+    background: $gradient-primary;
+    border-radius: 7px;
+
+    @include r($mobile) {
+      padding: 0;
+      margin-top: 14px;
+      background: transparent;
+    }
+  }
+
+  .button {
+    background: $white;
+    color: $primary-accent;
+  }
+
+  .logo {
+    &__black {
+      display: none;
+
+      @include r($mobile) {
+        display: block;
+      }
+    }
+
+    &__light {
+      display: block;
+
+      @include r($mobile) {
+        display: none;
+      }
+    }
+  }
+}
+
+.header:has(+ .main > .section--intro:first-child) {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  margin-bottom: 0;
+  z-index: 4;
+
+  .header__top {
+    background: unset;
+  }
+
+  .logo {
+    &__black {
+      display: block;
+
+      @include r($mobile) {
+        display: none;
+      }
+    }
+
+    &__light {
+      display: none;
+
+      @include r($mobile) {
+        display: block;
+      }
+    }
+  }
+
+  .burger {
+    &::before,
+    &::after,
+    &__item {
+      background: $white;
+    }
+  }
+
+  .breadcrumbs {
+    display: none;
+  }
+
+  .header__content .header__wrapper {
+    background: $white;
+
+    @include r($mobile) {
+      background-color: transparent;
+    }
+
+    .button {
+      background: $gradient-primary;
+      color: $white;
+    }
+
+    .breadcrumbs {
+      display: flex;
+    }
+  }
+}

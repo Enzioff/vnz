@@ -1,0 +1,65 @@
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 50%;
+  background-color: $nude;
+
+
+  &__item {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+
+    &:last-of-type {
+      .steps__counter::after {
+        display: none;
+      }
+    }
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  &__counter {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 65px;
+    height: 65px;
+
+    @include text($white, 24px, 500);
+
+    border-radius: 50%;
+    background: linear-gradient(90deg, #192D48 0%, #3E7E91 100%);
+
+    &::after {
+      content: '';
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      display: block;
+      width: 3px;
+      height: calc(100% + 30px);
+      transform: translateX(-50%);
+      background: linear-gradient(90deg, #192D48 0%, #3E7E91 100%);
+    }
+  }
+
+  &__text {
+    @include text($primary-accent, 20px, 500);
+
+    &--small {
+      font-size: 18px;
+    }
+
+    &--accent {
+      color: rgba($primary-accent, .7);
+    }
+  }
+}

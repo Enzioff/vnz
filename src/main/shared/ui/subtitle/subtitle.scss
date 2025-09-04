@@ -1,0 +1,26 @@
+.subtitle {
+  @include text($white, 18px, 600);
+
+  &--preview {
+    font-weight: 500;
+    line-height: 32px;
+    color: $primary-accent;
+
+    @include r($mobile) {
+      font-size: 14px;
+      line-height: 130%;
+    }
+  }
+
+  span {
+    color: $yellow;
+  }
+
+  &--slim {
+    font-weight: 500;
+  }
+
+  &--dark {
+    color: $primary-accent;
+  }
+}

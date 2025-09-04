@@ -1,0 +1,51 @@
+.page-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  max-width: 700px;
+  margin: 0 auto 70px;
+
+  @include r($mobile) {
+    align-items: flex-start;
+    gap: 15px;
+    margin: 0 0 35px 0;
+  }
+
+  &__title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    @include text($primary-accent, 40px, 600);
+    text-align: center;
+
+    @include r($mobile) {
+      font-size: 18px;
+      text-align: left;
+    }
+
+    &::after {
+      content: "";
+      display: block;
+      width: 106px;
+      height: 1px;
+      background-color: $primary-accent;
+
+      @include r($mobile) {
+        display: none;
+      }
+    }
+  }
+
+  &__text {
+    @include text($primary-accent, 18px, 500);
+    text-align: center;
+
+    @include r($mobile) {
+      font-size: 14px;
+      font-weight: 400;
+      text-align: left;
+    }
+  }
+}

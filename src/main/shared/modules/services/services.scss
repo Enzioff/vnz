@@ -1,0 +1,28 @@
+.services {
+  position: relative;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: -24px;
+    left: -33px;
+    display: flex;
+    width: 808px;
+    height: 228px;
+    background-color: $nude;
+    border-radius: 10px;
+  }
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 176px;
+    right: 68px;
+    display: flex;
+    width: 1337px;
+    height: 830px;
+    background-color: $nude;
+    border-radius: 10px;
+    z-index: 0;
+  }
+}

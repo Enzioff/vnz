@@ -1,0 +1,118 @@
+.form-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  padding: 45px 33px;
+  height: 422px;
+  background-color: $white;
+  border-radius: 10px;
+  box-shadow: 3px 5px 4px 0 #00000040;
+
+  @include r($mobile) {
+    gap: 24px;
+    padding: 22px 15px;
+    height: 290px;
+    border-radius: 5px;
+  }
+
+  &--clear {
+    padding: 0;
+    gap: 0;
+    background-color: transparent;
+    box-shadow: none;
+    border-radius: 0;
+  }
+
+  &__title {
+    @include text($primary-accent, 16px, 500);
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-bottom: 10px;
+  }
+
+  &__agreement {
+    margin: auto 0;
+  }
+
+  &__agree {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    cursor: pointer;
+
+    span {
+      @include text($primary, 16px, 400);
+
+      @include r($mobile) {
+        font-size: 12px;
+      }
+
+      a {
+        font-weight: 600;
+        cursor: pointer;
+
+        @include defaultHover();
+      }
+    }
+  }
+
+  &__item {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+
+    span {
+      position: absolute;
+      top: -10px;
+      left: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 4px;
+      @include text($primary, 16px, 400);
+      background-color: $white;
+      @include preventUserSelect();
+
+      @include r($mobile) {
+        left: 10px;
+        font-size: 14px;
+      }
+    }
+  }
+
+  &__button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 20px;
+    margin-top: auto;
+    width: 100%;
+
+    @include text($white, 22px, 600, none, 32px);
+
+    background-color: $yellow;
+    border-radius: 5px;
+    cursor: pointer;
+
+    @include defaultHover();
+
+    @include r($mobile) {
+      font-size: 14px;
+      line-height: 16px;
+    }
+  }
+}

@@ -1,0 +1,69 @@
+<style>
+    .temp {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        border-top: 1px solid lightgray;
+        z-index: 3;
+        background: #FFFFFF;
+    }
+
+    .temp__link {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 12px 12px;
+        font-family: inherit;
+        font-size: 18px;
+        text-align: center;
+        color: #FFFFFF;
+        border-radius: 10px;
+        overflow: hidden;
+        background: #4D3EDB;
+        transition: .2s linear;
+    }
+
+    .temp__text {
+        color: #1C1C1C;
+    }
+
+    .temp__link:hover {
+        opacity: 0.8;
+    }
+
+    .temp__wrapper {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .temp__list {
+        display: grid;
+        gap: 20px;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+</style>
+<div class="temp">
+    <div class="container">
+        <div class="temp__wrapper">
+            <p class="temp__text">Временная секция для навигации по вёрстке</p>
+            <div class="temp__list">
+                <a href="./index.html" class="temp__link">Главная</a>
+                <a href="./contacts.html" class="temp__link">Контакты</a>
+                <a href="./faq.html" class="temp__link">FAQ</a>
+                <a href="./digitalNomadVisa.html" class="temp__link">Виза цифрового кочевника</a>
+                <a href="./corporateTransfer.html" class="temp__link">Внутрикорпоративный перевод</a>
+                <a href="./receivingNie.html" class="temp__link">Получение NIE</a>
+                <a href="./citizenship.html" class="temp__link">Получение гражданства ЕС</a>
+                <a href="./soleProprietors.html" class="temp__link">Регистрация ИП в Испании</a>
+                <a href="./goldenVisa.html" class="temp__link">Продление "Золотой Визы"</a>
+                <a href="./documentsTranslate.html" class="temp__link">Перевод документов</a>
+                <a href="./familly.html" class="temp__link">ВНЖ по созданию семьи</a>
+                <a href="./news.html" class="temp__link">Статьи</a>
+                <a href="./openingAccount.html" class="temp__link">Открытие и разблокировка счёта</a>
+                <a href="./about.html" class="temp__link">О компании</a>
+            </div>
+        </div>
+    </div>
+</div>

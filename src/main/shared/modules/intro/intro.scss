@@ -1,0 +1,90 @@
+.intro {
+  display: flex;
+  flex-direction: column;
+
+  &__main {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 47px;
+  }
+
+  &__picture {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 738px;
+    overflow: hidden;
+    z-index: 0;
+
+    @include preventUserSelect();
+
+    img {
+      @include coverFull();
+    }
+  }
+
+  &__tag {
+    width: max-content;
+
+    @include r($mobile) {
+
+    }
+  }
+
+  &__feedback {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+  }
+
+  &__socials {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    padding: 21px 27px;
+    background-color: $white;
+    border-radius: 10px;
+    box-shadow: 3px 5px 4px 0 #00000040;
+
+    @include r($mobile) {
+      padding: 10px 16px;
+      border-radius: 5px;
+    }
+  }
+
+  &__detail {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    @include r($mobile) {
+      gap: 0;
+    }
+  }
+
+  &__text {
+    @include text($primary-accent, 16px, 500);
+
+    @include r($mobile) {
+      font-weight: 400;
+      font-size: 12px;
+    }
+
+    &--accent {
+      font-size: 18px;
+
+      @include r($mobile) {
+        font-weight: 400;
+        font-size: 12px;
+      }
+    }
+  }
+}

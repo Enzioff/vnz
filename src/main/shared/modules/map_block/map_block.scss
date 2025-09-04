@@ -1,0 +1,72 @@
+.map_block {
+
+    $var: 20px;
+    
+    .header-block {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 0px 10%; 
+    }
+
+    &__title {
+        @include text($primary-accent, 36px, 600);
+        position: relative;
+    }
+    &__title::after {
+        content: '';
+        position: absolute;
+        bottom: -5px;
+        width: 84%;
+        left: 8%;
+        height: 1px;
+        background-color: $primary-accent;
+    }
+
+    .subtitle {
+        text-align: center;
+        @include text($primary-accent, 20px, 500);
+        line-height: 145%;
+    }
+
+    &__subtitle {
+        @include text(rgba($primary-accent, .8), 16px, 500);
+    }
+
+    &__main {
+        background-color: #F7F5F2;
+        border-radius: 10px;
+        padding: 30px 40px;
+
+        .title {
+            margin-bottom: 30px;
+        }
+        
+    }
+
+    &__map {
+        border-radius: 10px;
+        overflow: hidden;
+        height: 520px;
+        img {
+            height: 100%;
+        }
+    }
+
+    &__socials {
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        gap: 30px;
+        padding-left: calc($var * 2);
+        
+    }
+
+    &__icon {
+        position: absolute;
+        left: 0;
+        top: 0;
+        transform: translateX(calc($var + -100%));
+    }
+
+}

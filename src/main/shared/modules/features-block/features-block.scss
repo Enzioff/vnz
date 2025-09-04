@@ -1,0 +1,52 @@
+.features-block {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  justify-content: space-between;
+  gap: 79px 25px;
+  width: 100%;
+  max-width: 1263px;
+  margin: 0 auto;
+
+  @include r($mobile) {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 26px;
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    @include r($mobile) {
+      grid-column: span 2;
+    }
+  }
+
+  &__title {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    @include text($primary, 20px, 500);
+
+    @include r($mobile) {
+      font-size: 18px;
+      font-weight: 600;
+    }
+
+    &::after {
+      content: "";
+      display: block;
+      width: 146px;
+      height: 4px;
+      background-color: $yellow;
+    }
+  }
+
+  &__subtitle {
+    @include text($primary, 18px, 500);
+
+    @include r($mobile) {
+      font-size: 16px;
+    }
+  }
+}

@@ -1,0 +1,125 @@
+.faq {
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+
+    @include r($mobile) {
+      gap: 14px;
+    }
+  }
+
+  &__title {
+    @include text($primary-accent, 64px, 600);
+
+    @include r($mobile) {
+      font-size: 18px;
+    }
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    padding: 20px 0;
+    border-bottom: 1px solid rgba($primary, .3);
+
+    @include r($mobile) {
+      padding: 13px 0;
+    }
+
+    &.active {
+      .faq__body {
+        padding-top: 16px;
+        height: auto;
+      }
+
+      .faq__icon {
+        transform: rotate(45deg);
+      }
+    }
+  }
+
+  &__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    cursor: pointer;
+
+    @include r($mobile) {
+      gap: 20px;
+    }
+  }
+
+  &__icon {
+    display: flex;
+    cursor: pointer;
+    transform: rotate(0deg);
+
+    @include r($mobile) {
+      width: 12px;
+      height: 12px;
+    }
+
+    svg {
+      display: flex;
+      @include r($mobile) {
+        width: 12px;
+        height: 12px;
+      }
+    }
+  }
+
+  &__head {
+    @include r($mobile) {
+      font-size: 16px;
+    }
+  }
+
+  &__body {
+    padding-top: 0;
+    height: 0;
+    overflow: hidden;
+  }
+
+  &__text {
+    @include text($primary-accent, 18px, 400);
+
+    @include r($mobile) {
+      font-size: 14px;
+    }
+
+    span {
+      color: $yellow;
+    }
+
+    &--title {
+      font-weight: 500;
+
+      &::after {
+        content: '';
+        display: block;
+        margin-top: 14px;
+        width: 142px;
+        height: 2px;
+        background-color: $primary-accent;
+      }
+    }
+  }
+
+  &__block {
+    &:not(:last-child) {
+      margin-bottom: 40px;
+    }
+  }
+
+  &__preview {
+    margin-bottom: 10px;
+  }
+}

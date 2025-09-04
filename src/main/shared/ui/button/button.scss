@@ -1,0 +1,33 @@
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 17px;
+  padding: 8px 15px;
+
+  @include text($white, 16px, 600, none, 24px);
+
+  background: $gradient-primary;
+  border-radius: 5px;
+
+  cursor: pointer;
+
+  @include defaultHover();
+
+  svg {
+    display: flex;
+    width: 9px;
+    height: 14px;
+  }
+
+  &--accent {
+    padding: 12px 17px;
+    @include text($white, 22px, 500, none, 24px);
+  }
+
+  &--mob-wide {
+    @include r($mobile) {
+      width: 100%;
+    }
+  }
+}

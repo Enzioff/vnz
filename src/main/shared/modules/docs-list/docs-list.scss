@@ -1,0 +1,9 @@
+.docs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  @include r($mobile) {
+    gap: 12px;
+  }
+}
